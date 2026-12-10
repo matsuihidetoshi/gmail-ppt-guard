@@ -1,0 +1,8 @@
+/* モーダル本体の見た目は Shadow DOM 内（content.js）で定義しています。
+   ここではホスト要素の配置のみ指定し、Gmail側CSSの影響を受けないようにします。 */
+#gpg-modal-host {
+  all: initial;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+}

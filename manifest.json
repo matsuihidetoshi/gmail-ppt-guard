@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail PowerPoint 添付ガード",
+  "version": "1.0.0",
+  "description": "Gmailで .pptx / .ppt が添付されたメールを送信する前に確認ダイアログを表示し、PDF変換忘れによる誤送信を防ぎます。",
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
